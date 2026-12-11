@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/aging-report-support",
+        "title": "Aging report support",
+        "image": "/service-photography/aging-report-support.webp"
+      },
+      {
+        "path": "/services/prior-authorization-tracking",
+        "title": "Prior authorization tracking",
+        "image": "/service-photography/prior-authorization-tracking.webp"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/billing-team-workflow-optimization",
+        "title": "Billing Team Workflow Optimization",
+        "image": "/service-photos/billing-team-workflow-optimization.webp"
+      },
+      {
+        "path": "/services/medical-billing-compliance-monitoring",
+        "title": "Medical Billing Compliance Monitoring",
+        "image": "/service-photos/medical-billing-compliance-monitoring.webp"
+      },
+      {
+        "path": "/services/medical-billing-exception-handling",
+        "title": "Medical Billing Exception Handling",
+        "image": "/service-photos/medical-billing-exception-handling.webp"
+      },
+      {
+        "path": "/services/medical-billing-missing-information-tracking",
+        "title": "Medical Billing Missing Information Tracking",
+        "image": "/service-photos/medical-billing-missing-information-tracking.webp"
+      },
+      {
+        "path": "/services/medical-billing-operational-efficiency-tools",
+        "title": "Medical Billing Operational Efficiency Tools Support",
+        "image": "/service-photos/medical-billing-operational-efficiency-tools.webp"
+      },
+      {
+        "path": "/services/medical-billing-reporting-and-analytics",
+        "title": "Medical Billing Reporting and Analytics",
+        "image": "/service-photos/medical-billing-reporting-and-analytics.webp"
+      },
+      {
+        "path": "/services/medical-billing-software-integration-support",
+        "title": "Medical Billing Software Integration Support",
+        "image": "/service-photos/medical-billing-software-integration-support.webp"
+      },
+      {
+        "path": "/services/medical-billing-training-and-support",
+        "title": "Medical Billing Training and Support",
+        "image": "/service-photos/medical-billing-training-and-support.webp"
+      },
+      {
+        "path": "/services/medical-billing-worklist-organization",
+        "title": "Medical Billing Worklist Organization",
+        "image": "/service-photos/medical-billing-worklist-organization.webp"
+      },
+      {
+        "path": "/services/payment-posting-support",
+        "title": "Payment posting support",
+        "image": "/service-photography/payment-posting-support.webp"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/claims-preparation-support",
+        "title": "Claims preparation support",
+        "image": "/service-photography/claims-preparation-support.webp"
+      },
+      {
+        "path": "/services/denial-queue-coordination",
+        "title": "Denial queue coordination",
+        "image": "/service-photography/denial-queue-coordination.webp"
+      },
+      {
+        "path": "/services/eligibility-workflow-support",
+        "title": "Eligibility workflow support",
+        "image": "/service-photography/eligibility-workflow-support.webp"
+      },
+      {
+        "path": "/services/provider-enrollment-admin-support",
+        "title": "Provider enrollment admin support",
+        "image": "/service-photography/provider-enrollment-admin-support.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/patient-account-support",
+        "title": "Patient account support",
+        "image": "/service-photography/patient-account-support.webp"
+      }
+    ]
+  }
+]
