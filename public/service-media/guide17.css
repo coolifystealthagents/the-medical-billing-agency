@@ -219,3 +219,6 @@ body:has([data-reader17=legacy]) .ip-fit{display:grid;grid-template-columns:repe
 .pep-reader17 h3{margin-top:1.75em}
 .pep-reader17 li+li{margin-top:.85rem}
 .pep-reader17 table{display:block;overflow-x:auto}
+
+/* Contextual outline icons for related service links. */
+.vc-ledger .vc-related-icon{display:flex;align-items:center;gap:10px;color:var(--red);font:600 18px var(--lg-mono);margin-bottom:12px}
