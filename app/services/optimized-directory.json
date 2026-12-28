@@ -1,0 +1,124 @@
+[
+  {
+    "name": "Payment & denial follow-up",
+    "items": [
+      {
+        "path": "/services/aging-report-support",
+        "title": "Aging report support",
+        "description": "Prepare aging-report follow-up worklists and route unresolved balances for review.",
+        "image": "/service-overview/b04bb7f9cd4c.webp"
+      },
+      {
+        "path": "/services/medical-billing-exception-handling",
+        "title": "Medical Billing Exception Handling",
+        "description": "Document billing exceptions and prepare supporting records for reviewer action.",
+        "image": "/service-overview/6c1e4412f4f6.webp"
+      },
+      {
+        "path": "/services/payment-posting-support",
+        "title": "Payment posting support",
+        "description": "Record payment-posting evidence and flag unmatched remittance records.",
+        "image": "/service-overview/c583e09ab694.webp"
+      },
+      {
+        "path": "/services/denial-queue-coordination",
+        "title": "Denial queue coordination",
+        "description": "Maintain denial status records and route next actions to qualified owners.",
+        "image": "/service-overview/5e0794232ce3.webp"
+      },
+      {
+        "path": "/services/patient-account-support",
+        "title": "Patient account support",
+        "description": "Coordinate routine patient account inquiries and escalate sensitive issues.",
+        "image": "/service-overview/5999fa98eda7.webp"
+      }
+    ]
+  },
+  {
+    "name": "Eligibility, authorizations & claims",
+    "items": [
+      {
+        "path": "/services/prior-authorization-tracking",
+        "title": "Prior authorization tracking",
+        "description": "Track authorization requests, payer responses and pending administrative steps.",
+        "image": "/service-overview/2977b5db8814.webp"
+      },
+      {
+        "path": "/services/medical-billing-missing-information-tracking",
+        "title": "Medical Billing Missing Information Tracking",
+        "description": "Track missing claim information and coordinate approved document requests.",
+        "image": "/service-overview/26f8f3f15ccc.webp"
+      },
+      {
+        "path": "/services/claims-preparation-support",
+        "title": "Claims preparation support",
+        "description": "Compile approved administrative claim inputs for qualified billing review.",
+        "image": "/service-overview/e7dc3fcff50a.webp"
+      },
+      {
+        "path": "/services/eligibility-workflow-support",
+        "title": "Eligibility workflow support",
+        "description": "Organize authorized eligibility responses and route coverage questions.",
+        "image": "/service-overview/16ffd13523dc.webp"
+      },
+      {
+        "path": "/services/provider-enrollment-admin-support",
+        "title": "Provider enrollment admin support",
+        "description": "Track approved enrollment forms, supporting records and payer responses.",
+        "image": "/service-overview/6d9e55b3192d.webp"
+      }
+    ]
+  },
+  {
+    "name": "Compliance & workflow coordination",
+    "items": [
+      {
+        "path": "/services/billing-team-workflow-optimization",
+        "title": "Billing Team Workflow Optimization",
+        "description": "Document current billing processes and prepare improvement notes for review.",
+        "image": "/service-overview/b2e3c7829402.webp"
+      },
+      {
+        "path": "/services/medical-billing-compliance-monitoring",
+        "title": "Medical Billing Compliance Monitoring",
+        "description": "Compile billing compliance evidence and route questions to authorized reviewers.",
+        "image": "/service-overview/ce785df48cb3.webp"
+      },
+      {
+        "path": "/services/medical-billing-operational-efficiency-tools",
+        "title": "Medical Billing Operational Efficiency Tools Support",
+        "description": "Organize billing process records and flag administrative bottlenecks.",
+        "image": "/service-overview/5138a5fc83cc.webp"
+      },
+      {
+        "path": "/services/medical-billing-software-integration-support",
+        "title": "Medical Billing Software Integration Support",
+        "description": "Coordinate approved billing software setup and document integration issues.",
+        "image": "/service-overview/8ae2a7f6f9a6.webp"
+      },
+      {
+        "path": "/services/medical-billing-training-and-support",
+        "title": "Medical Billing Training and Support",
+        "description": "Organize approved billing training resources and staff support requests.",
+        "image": "/service-overview/cdbedc7e3683.webp"
+      },
+      {
+        "path": "/services/medical-billing-worklist-organization",
+        "title": "Medical Billing Worklist Organization",
+        "description": "Maintain prioritized worklists, review checkpoints and unresolved items.",
+        "image": "/service-overview/9d8829561e7c.webp"
+      }
+    ]
+  },
+  {
+    "name": "Reporting & analysis",
+    "items": [
+      {
+        "path": "/services/medical-billing-reporting-and-analytics",
+        "title": "Medical Billing Reporting and Analytics",
+        "description": "Compile defined billing performance reports and source-linked metrics.",
+        "image": "/service-overview/b4c47481244a.webp"
+      }
+    ]
+  }
+]
