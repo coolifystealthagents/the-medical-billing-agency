@@ -16,5 +16,6 @@ import "./contact-fonts.css";
 import "./contact-experience.css";
 
 import "./site-chrome-fixes.css";
+import "./typography.css";
 
 import Reader17 from "./Reader17";
